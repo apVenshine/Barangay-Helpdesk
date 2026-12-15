@@ -2,14 +2,14 @@
 
 Web-based complaint management for a barangay. Residents' complaints can be listed, searched, viewed, added, edited and deleted.
 
-**Live URL:** _(add after deploy)_
-**API URL:** _(add after deploy)_
+**Live URL:** https://barangay-helpdesk-sz91.vercel.app/
+**API URL:** https://barangay-helpdesk-eg2e.vercel.app/
 
 ## Team and roles
 | Member | Role |
 |---|---|
-| Janelle Cara V. Paraiso | _(fill in)_ |
-| Angel Mae C. Patoc | _(fill in)_ |
+| Janelle Cara V. Paraiso | Tester, Coder |
+| Angel Mae C. Patoc | Tester,Coder |
 
 ## Major table: `complaint`
 Full CRUD in the app. Lookups (read only): `resident`, `complaint_category`, `barangay_staff`.
@@ -37,4 +37,5 @@ Data: `complaint` had 6 rows, so 12 more were added (18 total), plus 2 categorie
 Earlier schema changes (already in the original project): `resident.username/password_hash`, `current_status` on complaint and service_request, `barangay_staff.is_active`, nullable `updated_by` in the history tables.
 
 ## Screenshots
-_(list, form, mobile view)_
+<img width="1917" height="830" alt="image" src="https://github.com/user-attachments/assets/6d4a55f8-7db3-43d0-b6f8-5d26d1f259f1" />
+
